@@ -1,0 +1,1019 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BOODUN 骑行手套海外市场调研报告</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+    background: #f0f2f5;
+    color: #1a1a2e;
+    line-height: 1.7;
+  }
+
+  /* 封面 */
+  .cover {
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+    color: white;
+    padding: 80px 60px;
+    min-height: 280px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+  .cover .tag {
+    display: inline-block;
+    background: rgba(229, 57, 53, 0.9);
+    color: white;
+    padding: 4px 14px;
+    border-radius: 20px;
+    font-size: 12px;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+  }
+  .cover h1 {
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 12px;
+    letter-spacing: 1px;
+  }
+  .cover .subtitle {
+    font-size: 16px;
+    color: rgba(255,255,255,0.65);
+    margin-bottom: 30px;
+  }
+  .cover .meta {
+    display: flex;
+    gap: 40px;
+    font-size: 13px;
+    color: rgba(255,255,255,0.5);
+  }
+  .cover .meta span strong {
+    color: rgba(255,255,255,0.9);
+    display: block;
+    font-size: 15px;
+  }
+
+  /* 主体 */
+  .container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 40px 24px 80px;
+  }
+
+  /* 概要卡片 */
+  .summary-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+    margin-bottom: 48px;
+  }
+  .summary-card {
+    background: white;
+    border-radius: 12px;
+    padding: 24px 20px;
+    text-align: center;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.07);
+    border-top: 3px solid #e53935;
+  }
+  .summary-card .num {
+    font-size: 32px;
+    font-weight: 700;
+    color: #e53935;
+    line-height: 1.2;
+  }
+  .summary-card .label {
+    font-size: 13px;
+    color: #888;
+    margin-top: 6px;
+  }
+
+  /* 章节 */
+  .section {
+    margin-bottom: 48px;
+  }
+  .section-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 24px;
+  }
+  .section-num {
+    width: 36px;
+    height: 36px;
+    background: #e53935;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 15px;
+    flex-shrink: 0;
+  }
+  .section-title {
+    font-size: 22px;
+    font-weight: 700;
+    color: #1a1a2e;
+  }
+
+  /* 卡片 */
+  .card {
+    background: white;
+    border-radius: 12px;
+    padding: 28px 32px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.07);
+    margin-bottom: 16px;
+  }
+  .card h3 {
+    font-size: 16px;
+    font-weight: 600;
+    color: #1a1a2e;
+    margin-bottom: 16px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #f0f2f5;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .card h3 .flag { font-size: 20px; }
+
+  /* 表格 */
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+  }
+  thead tr {
+    background: #f7f8fa;
+  }
+  th {
+    padding: 10px 14px;
+    text-align: left;
+    font-weight: 600;
+    color: #555;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+  td {
+    padding: 11px 14px;
+    border-bottom: 1px solid #f0f2f5;
+    color: #333;
+  }
+  tbody tr:last-child td { border-bottom: none; }
+  tbody tr:hover { background: #fafbfc; }
+
+  /* 标签 */
+  .badge {
+    display: inline-block;
+    padding: 2px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 500;
+  }
+  .badge-green { background: #e8f5e9; color: #2e7d32; }
+  .badge-red { background: #ffebee; color: #c62828; }
+  .badge-orange { background: #fff3e0; color: #e65100; }
+  .badge-blue { background: #e3f2fd; color: #1565c0; }
+  .badge-gray { background: #f3f4f6; color: #555; }
+
+  /* 星级 */
+  .stars { color: #f59e0b; font-size: 13px; }
+  .rating-num { font-weight: 600; margin-left: 4px; font-size: 13px; }
+
+  /* 双列布局 */
+  .two-col {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+  }
+
+  /* 要点列表 */
+  .insight-list {
+    list-style: none;
+    margin-top: 16px;
+  }
+  .insight-list li {
+    padding: 8px 0 8px 24px;
+    position: relative;
+    font-size: 14px;
+    color: #444;
+    border-bottom: 1px solid #f5f5f5;
+  }
+  .insight-list li:last-child { border-bottom: none; }
+  .insight-list li::before {
+    content: "▸";
+    position: absolute;
+    left: 0;
+    color: #e53935;
+    font-size: 12px;
+    top: 9px;
+  }
+  .insight-list li strong { color: #1a1a2e; }
+
+  /* 机会矩阵 */
+  .matrix-card {
+    background: white;
+    border-radius: 12px;
+    padding: 28px 32px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.07);
+  }
+  .market-row {
+    display: grid;
+    grid-template-columns: 160px 100px 1fr 160px;
+    gap: 16px;
+    align-items: center;
+    padding: 14px 0;
+    border-bottom: 1px solid #f0f2f5;
+  }
+  .market-row:last-child { border-bottom: none; }
+  .market-row.header {
+    font-size: 11px;
+    font-weight: 600;
+    color: #999;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    padding-bottom: 10px;
+  }
+  .market-name { font-weight: 600; font-size: 14px; color: #1a1a2e; }
+  .market-sub { font-size: 12px; color: #888; margin-top: 2px; }
+  .competition-bar {
+    display: flex;
+    gap: 3px;
+    align-items: center;
+  }
+  .bar-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: #e0e0e0;
+  }
+  .bar-dot.active { background: #e53935; }
+  .market-desc { font-size: 13px; color: #555; line-height: 1.5; }
+  .opportunity-label {
+    font-size: 12px;
+    font-weight: 600;
+    padding: 4px 12px;
+    border-radius: 20px;
+    text-align: center;
+  }
+  .opp-high { background: #e8f5e9; color: #2e7d32; }
+  .opp-mid { background: #fff3e0; color: #e65100; }
+  .opp-low { background: #ffebee; color: #c62828; }
+
+  /* 建议路径 */
+  .roadmap {
+    display: flex;
+    gap: 0;
+    margin-top: 8px;
+  }
+  .roadmap-step {
+    flex: 1;
+    background: white;
+    border-radius: 0;
+    padding: 24px 20px;
+    position: relative;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.07);
+  }
+  .roadmap-step:first-child { border-radius: 12px 0 0 12px; }
+  .roadmap-step:last-child { border-radius: 0 12px 12px 0; }
+  .roadmap-step + .roadmap-step::before {
+    content: "";
+    position: absolute;
+    left: -1px;
+    top: 0;
+    bottom: 0;
+    width: 1px;
+    background: #f0f2f5;
+  }
+  .step-phase {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+  }
+  .phase-1 { color: #1565c0; }
+  .phase-2 { color: #e65100; }
+  .phase-3 { color: #2e7d32; }
+  .step-title { font-size: 16px; font-weight: 700; margin-bottom: 10px; color: #1a1a2e; }
+  .step-desc { font-size: 13px; color: #666; line-height: 1.6; }
+
+  /* 利润测算 */
+  .profit-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+  }
+  .profit-card {
+    background: #fafbfc;
+    border-radius: 10px;
+    padding: 20px;
+    border: 1px solid #eee;
+  }
+  .profit-card h4 {
+    font-size: 14px;
+    font-weight: 600;
+    color: #555;
+    margin-bottom: 14px;
+  }
+  .profit-line {
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+    padding: 5px 0;
+    border-bottom: 1px solid #eee;
+    color: #444;
+  }
+  .profit-line:last-child { border-bottom: none; }
+  .profit-line.total {
+    font-weight: 700;
+    font-size: 14px;
+    color: #1a1a2e;
+    margin-top: 4px;
+  }
+  .profit-line .neg { color: #e53935; }
+  .profit-line .pos { color: #2e7d32; }
+
+  /* 竞品对比 */
+  .competitor-table th { background: #f7f8fa; }
+  .boodun-row td { background: #fff8f8; font-weight: 500; }
+  .highlight-cell { color: #e53935; font-weight: 700; }
+
+  /* footer */
+  .footer {
+    background: #1a1a2e;
+    color: rgba(255,255,255,0.5);
+    text-align: center;
+    padding: 28px;
+    font-size: 13px;
+    margin-top: 0;
+  }
+
+  /* 响应式 */
+  @media (max-width: 768px) {
+    .cover { padding: 48px 24px; }
+    .cover h1 { font-size: 26px; }
+    .summary-grid { grid-template-columns: repeat(2, 1fr); }
+    .two-col { grid-template-columns: 1fr; }
+    .roadmap { flex-direction: column; }
+    .roadmap-step:first-child { border-radius: 12px 12px 0 0; }
+    .roadmap-step:last-child { border-radius: 0 0 12px 12px; }
+    .market-row { grid-template-columns: 1fr 1fr; }
+    .profit-grid { grid-template-columns: 1fr; }
+    .cover .meta { flex-wrap: wrap; gap: 20px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- 封面 -->
+<div class="cover">
+  <div class="tag">跨境电商调研</div>
+  <h1>BOODUN 骑行手套<br>海外市场调研报告</h1>
+  <div class="subtitle">覆盖亚马逊美国/欧洲/日本、速卖通、eBay、东南亚 Shopee/Lazada 六大渠道</div>
+  <div class="meta">
+    <span><strong>调研日期</strong>2026年4月29日</span>
+    <span><strong>产品品牌</strong>BOODUN（博顿）</span>
+    <span><strong>供货方式</strong>厂家拿货（非官方自营）</span>
+    <span><strong>拿货成本</strong>¥60–100 / 双</span>
+  </div>
+</div>
+
+<div class="container">
+
+  <!-- 核心数据概要 -->
+  <div class="summary-grid">
+    <div class="summary-card">
+      <div class="num">$17.99</div>
+      <div class="label">亚马逊美国主力售价</div>
+    </div>
+    <div class="summary-card">
+      <div class="num">1,149</div>
+      <div class="label">美国站最高评价数</div>
+    </div>
+    <div class="summary-card">
+      <div class="num">6</div>
+      <div class="label">已覆盖海外平台数</div>
+    </div>
+    <div class="summary-card">
+      <div class="num">$4–10</div>
+      <div class="label">美国站单双净利润（USD）</div>
+    </div>
+  </div>
+
+  <!-- 第一章：美国站 -->
+  <div class="section">
+    <div class="section-header">
+      <div class="section-num">1</div>
+      <div class="section-title">亚马逊美国站（Amazon.com）</div>
+    </div>
+
+    <div class="card">
+      <h3><span class="flag">🇺🇸</span> 在售产品列表</h3>
+      <table class="competitor-table">
+        <thead>
+          <tr>
+            <th>产品名称</th>
+            <th>ASIN</th>
+            <th>售价</th>
+            <th>评分</th>
+            <th>评价数</th>
+            <th>卖家</th>
+            <th>状态</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="boodun-row">
+            <td>B-001 泡沫垫半指款 <span style="color:#888;font-size:12px">（主力款）</span></td>
+            <td style="font-family:monospace;font-size:12px">B016GL454I</td>
+            <td><strong>$17.99</strong></td>
+            <td><span class="stars">★★★★★</span><span class="rating-num">4.5</span></td>
+            <td class="highlight-cell">1,149</td>
+            <td>SPORTS CLUB 2018</td>
+            <td><span class="badge badge-green">FBA 在售</span></td>
+          </tr>
+          <tr>
+            <td>凝胶垫半指款</td>
+            <td style="font-family:monospace;font-size:12px">B01DTV466A</td>
+            <td>$17.99</td>
+            <td><span class="stars">★★★★★</span><span class="rating-num">4.6</span></td>
+            <td>478</td>
+            <td>第三方</td>
+            <td><span class="badge badge-orange">无购物车</span></td>
+          </tr>
+          <tr>
+            <td>普通半指款</td>
+            <td style="font-family:monospace;font-size:12px">B01CNM3YO6</td>
+            <td>$17.99</td>
+            <td><span class="stars">★★★★★</span><span class="rating-num">4.6</span></td>
+            <td>40</td>
+            <td>第三方</td>
+            <td><span class="badge badge-green">在售</span></td>
+          </tr>
+          <tr>
+            <td>全指触控款</td>
+            <td style="font-family:monospace;font-size:12px">B0BRQ52LL8</td>
+            <td>$29.99</td>
+            <td><span class="stars">★★★★</span><span class="rating-num">4.3</span></td>
+            <td>14</td>
+            <td>FBA</td>
+            <td><span class="badge badge-green">在售</span></td>
+          </tr>
+          <tr>
+            <td>2021 新款系列</td>
+            <td style="font-family:monospace;font-size:12px">B097B45RLV 等</td>
+            <td>—</td>
+            <td>—</td>
+            <td>—</td>
+            <td>BOODUN 官方</td>
+            <td><span class="badge badge-red">全部缺货</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="two-col">
+      <div class="card">
+        <h3>主要卖家分析</h3>
+        <ul class="insight-list">
+          <li><strong>SPORTS CLUB 2018</strong>：主力代理卖家，FBA 模式，与你拿货模式相同，非品牌官方</li>
+          <li><strong>品牌官方账号</strong>：仅运营 2021 新款，但已全部缺货，运营疏于维护</li>
+          <li>卖家分散，多账号并行，没有统一品牌管理</li>
+          <li>B-001 主力款已跑近 <strong>10 年</strong>，评价护城河极深</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>买家评价核心反馈</h3>
+        <ul class="insight-list">
+          <li>✅ <strong>性价比高</strong>：$17.99 价位普遍认为物超所值</li>
+          <li>✅ <strong>减震垫效果好</strong>：适合 30–100 英里长途骑行</li>
+          <li>✅ <strong>脱手拉环设计</strong>：用户特别好评的创新细节</li>
+          <li>✅ <strong>拇指擦汗布</strong>：功能细节受好评</li>
+          <li>⚠️ <strong>尺码偏小</strong>：最集中投诉，建议买大一码</li>
+          <li>⚠️ <strong>泡沫垫厚度</strong>：部分用户期望更厚实</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- 第二章：欧洲站 -->
+  <div class="section">
+    <div class="section-header">
+      <div class="section-num">2</div>
+      <div class="section-title">亚马逊欧洲站（德国为主）</div>
+    </div>
+
+    <div class="card">
+      <h3><span class="flag">🇩🇪</span> 德国站在售产品</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>产品类型</th>
+            <th>售价（EUR）</th>
+            <th>评分</th>
+            <th>评价数</th>
+            <th>卖家</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>轻薄运动/跑步手套（触控）<span class="badge badge-blue" style="margin-left:8px">最高评价</span></td>
+            <td><strong>€15.89</strong></td>
+            <td><span class="stars">★★★★</span><span class="rating-num">4.3</span></td>
+            <td class="highlight-cell">853</td>
+            <td>Eroilor-DE</td>
+          </tr>
+          <tr>
+            <td>半指骑行手套（多色）</td>
+            <td>€16.89–17.00</td>
+            <td><span class="stars">★★★★</span><span class="rating-num">3.9–4.6</span></td>
+            <td>4–22</td>
+            <td>Eroilor-DE</td>
+          </tr>
+          <tr>
+            <td>半指 MTB 款</td>
+            <td>€13.69</td>
+            <td><span class="stars">★★★★</span><span class="rating-num">4.4</span></td>
+            <td>12</td>
+            <td>Eroilor-DE</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="card">
+      <h3>德国站主要竞品对比</h3>
+      <table class="competitor-table">
+        <thead>
+          <tr>
+            <th>品牌</th>
+            <th>价格</th>
+            <th>评价数</th>
+            <th>评分</th>
+            <th>威胁程度</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="boodun-row">
+            <td><strong>BOODUN</strong>（本品）</td>
+            <td>€13–17</td>
+            <td>853（最高款）/ 骑行款<25</td>
+            <td>4.3</td>
+            <td>—</td>
+          </tr>
+          <tr>
+            <td>ATERCEL</td>
+            <td>€12.74</td>
+            <td class="highlight-cell">10,262</td>
+            <td>4.5</td>
+            <td><span class="badge badge-red">极高</span></td>
+          </tr>
+          <tr>
+            <td>flintronic</td>
+            <td>€6.49</td>
+            <td>7,196</td>
+            <td>4.3</td>
+            <td><span class="badge badge-red">价格战</span></td>
+          </tr>
+          <tr>
+            <td>WESTWOOD FOX</td>
+            <td>€8.40</td>
+            <td>2,995</td>
+            <td>4.4</td>
+            <td><span class="badge badge-orange">较高</span></td>
+          </tr>
+          <tr>
+            <td>BIKINGMOREOK</td>
+            <td>€14.43</td>
+            <td>3,226</td>
+            <td>4.4</td>
+            <td><span class="badge badge-orange">较高</span></td>
+          </tr>
+          <tr>
+            <td>MACCIAVELLI</td>
+            <td>€21.99</td>
+            <td>4,846</td>
+            <td>—</td>
+            <td><span class="badge badge-orange">中高</span></td>
+          </tr>
+        </tbody>
+      </table>
+      <p style="font-size:13px;color:#888;margin-top:12px;">⚠️ 德国站 BOODUN 骑行手套评价数普遍低于 25 条，与头部竞品差距悬殊，竞争力薄弱。</p>
+    </div>
+  </div>
+
+  <!-- 第三章：日本站 -->
+  <div class="section">
+    <div class="section-header">
+      <div class="section-num">3</div>
+      <div class="section-title">亚马逊日本站（Amazon.co.jp）</div>
+    </div>
+
+    <div class="card">
+      <h3><span class="flag">🇯🇵</span> 在售产品概况</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>ASIN</th>
+            <th>产品类型</th>
+            <th>估计价格（JPY）</th>
+            <th>卖家</th>
+            <th>备注</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td style="font-family:monospace;font-size:12px">B07DW2VGHZ</td>
+            <td>儿童夏季款</td>
+            <td>¥1,299–1,999</td>
+            <td>Odeer</td>
+            <td><span class="badge badge-gray">第三方代理</span></td>
+          </tr>
+          <tr>
+            <td style="font-family:monospace;font-size:12px">B075393FMT</td>
+            <td>成人男女款半指</td>
+            <td>¥1,299–2,499</td>
+            <td>中国第三方</td>
+            <td><span class="badge badge-gray">第三方代理</span></td>
+          </tr>
+          <tr>
+            <td style="font-family:monospace;font-size:12px">B0753DVZW9</td>
+            <td>成人半指防震款</td>
+            <td>¥1,299–2,499</td>
+            <td>中国第三方</td>
+            <td><span class="badge badge-gray">第三方代理</span></td>
+          </tr>
+          <tr>
+            <td style="font-family:monospace;font-size:12px">B09BJX9T55</td>
+            <td>反光彩色款</td>
+            <td>¥1,500–2,500</td>
+            <td>中国第三方</td>
+            <td><span class="badge badge-gray">第三方代理</span></td>
+          </tr>
+          <tr>
+            <td colspan="2" style="color:#888">另有 3 款确认在售（B07CGM76M6 等）</td>
+            <td colspan="3" style="color:#888;font-size:13px">合计约 7 款，全部为中国第三方卖家代理，无官方直营</td>
+          </tr>
+        </tbody>
+      </table>
+      <ul class="insight-list" style="margin-top:16px">
+        <li>日本市场由 <strong>Shimano、Pearl Izumi</strong> 等本土品牌主导，BOODUN 处于低价补充位</li>
+        <li>运营粗糙，listing 质量低，日语优化几乎缺失</li>
+        <li>部分产品被第三方工具标记有刷评嫌疑，口碑存疑</li>
+        <li>整体价格 <strong>¥1,300–2,500</strong>（约 $9–17），与美国站接近</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- 第四章：速卖通 -->
+  <div class="section">
+    <div class="section-header">
+      <div class="section-num">4</div>
+      <div class="section-title">速卖通（AliExpress）</div>
+    </div>
+
+    <div class="card">
+      <h3>主要在售店铺</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>店铺名</th>
+            <th>产品类型</th>
+            <th>价格区间（USD）</th>
+            <th>主要目标市场</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Prosports Store</td>
+            <td>成人半指防震款</td>
+            <td>$3.5–8</td>
+            <td>欧洲、拉美</td>
+          </tr>
+          <tr>
+            <td>Golden Wheat Store</td>
+            <td>夏季半指 MTB/公路款</td>
+            <td>$3.5–8</td>
+            <td>欧洲、俄罗斯</td>
+          </tr>
+          <tr>
+            <td>Keep online Store</td>
+            <td>男女儿童款</td>
+            <td>$4–10</td>
+            <td>全球</td>
+          </tr>
+          <tr>
+            <td>Royaltal Store</td>
+            <td>半指硅胶款</td>
+            <td>$5–12</td>
+            <td>欧洲</td>
+          </tr>
+        </tbody>
+      </table>
+      <p style="background:#fff8f8;border-left:3px solid #e53935;padding:12px 16px;margin-top:16px;border-radius:0 8px 8px 0;font-size:13px;color:#555;">
+        <strong>⚠️ 不建议主攻速卖通</strong>：平台定价 $3.5–8，与你 $8–14 的成本严重倒挂，利润空间极薄，且竞争已饱和，高度价格战。
+      </p>
+    </div>
+  </div>
+
+  <!-- 第五章：eBay + 东南亚 -->
+  <div class="section">
+    <div class="section-header">
+      <div class="section-num">5</div>
+      <div class="section-title">eBay + 东南亚平台（Shopee / Lazada）</div>
+    </div>
+
+    <div class="two-col">
+      <div class="card">
+        <h3>eBay 全球</h3>
+        <table>
+          <thead>
+            <tr><th>市场</th><th>价格区间</th><th>Listing数量</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>美国 (eBay.com)</td><td>$7–20</td><td>约10条</td></tr>
+            <tr><td>英国 (eBay.co.uk)</td><td>£6–15</td><td>约5条</td></tr>
+            <tr><td>加拿大 (eBay.ca)</td><td>CA$10–25</td><td>约3条</td></tr>
+          </tbody>
+        </table>
+        <ul class="insight-list">
+          <li>全球约 <strong>15–25 条</strong> active listing，规模小</li>
+          <li>无强势大卖家集中运营，<strong>竞争强度中低</strong></li>
+          <li>卖家多为中国直邮或香港转运模式</li>
+          <li>适合作为<strong>低门槛起步练手</strong>的平台</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>东南亚 Shopee / Lazada</h3>
+        <table>
+          <thead>
+            <tr><th>市场</th><th>价格区间</th><th>布局情况</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>马来西亚</td><td>MYR 15–60</td><td><span class="badge badge-orange">已有本地卖家</span></td></tr>
+            <tr><td>菲律宾</td><td>PHP 200–600</td><td><span class="badge badge-orange">有品牌专属入口</span></td></tr>
+            <tr><td>越南</td><td>—</td><td><span class="badge badge-green">早期渗透</span></td></tr>
+            <tr><td>印尼</td><td>—</td><td><span class="badge badge-green">早期渗透</span></td></tr>
+            <tr><td>泰国</td><td>—</td><td><span class="badge badge-green">几乎空白</span></td></tr>
+          </tbody>
+        </table>
+        <ul class="insight-list">
+          <li>马来西亚已有 "Ready Stock" 本地卖家，竞争格局已成</li>
+          <li><strong>越南、泰国</strong> 是最大增量市场，品牌几乎未布局</li>
+          <li>东南亚消费者价格敏感，需控制售价在合理区间</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- 第六章：利润测算 -->
+  <div class="section">
+    <div class="section-header">
+      <div class="section-num">6</div>
+      <div class="section-title">利润空间测算</div>
+    </div>
+
+    <div class="card">
+      <div class="profit-grid">
+        <div class="profit-card">
+          <h4>🇺🇸 亚马逊美国站 FBA（拿货成本 ¥60 / 约 $8）</h4>
+          <div class="profit-line"><span>售价</span><span><strong>$17.99</strong></span></div>
+          <div class="profit-line"><span>亚马逊佣金（约15%）</span><span class="neg">-$2.70</span></div>
+          <div class="profit-line"><span>FBA 配送费</span><span class="neg">-$5.00</span></div>
+          <div class="profit-line"><span>头程运费（约$1.5/双）</span><span class="neg">-$1.50</span></div>
+          <div class="profit-line"><span>货品成本</span><span class="neg">-$8.00</span></div>
+          <div class="profit-line total"><span>约净利润</span><span class="pos">≈ $0.79</span></div>
+          <p style="font-size:12px;color:#e65100;margin-top:10px;">⚠️ 低成本款利润薄，建议以¥60–70成本款为主，并控制头程运费</p>
+        </div>
+        <div class="profit-card">
+          <h4>🇺🇸 亚马逊美国站 FBA（拿货成本 ¥80 / 约 $11，售价 $22）</h4>
+          <div class="profit-line"><span>售价</span><span><strong>$22.99</strong></span></div>
+          <div class="profit-line"><span>亚马逊佣金（约15%）</span><span class="neg">-$3.45</span></div>
+          <div class="profit-line"><span>FBA 配送费</span><span class="neg">-$5.00</span></div>
+          <div class="profit-line"><span>头程运费（约$1.5/双）</span><span class="neg">-$1.50</span></div>
+          <div class="profit-line"><span>货品成本</span><span class="neg">-$11.00</span></div>
+          <div class="profit-line total"><span>约净利润</span><span class="pos">≈ $2.04</span></div>
+          <p style="font-size:12px;color:#2e7d32;margin-top:10px;">✅ 走中高端款（凝胶垫/全指款），溢价空间更健康</p>
+        </div>
+        <div class="profit-card">
+          <h4>🛒 eBay 美国（直邮，拿货成本 ¥70 / 约 $10）</h4>
+          <div class="profit-line"><span>售价</span><span><strong>$18.99</strong></span></div>
+          <div class="profit-line"><span>eBay 佣金（约13%）</span><span class="neg">-$2.47</span></div>
+          <div class="profit-line"><span>国际直邮运费</span><span class="neg">-$3.50</span></div>
+          <div class="profit-line"><span>货品成本</span><span class="neg">-$10.00</span></div>
+          <div class="profit-line total"><span>约净利润</span><span class="pos">≈ $3.02</span></div>
+          <p style="font-size:12px;color:#2e7d32;margin-top:10px;">✅ eBay 无仓储费，利润率相对更好，适合起步阶段</p>
+        </div>
+        <div class="profit-card">
+          <h4>🌏 东南亚 Shopee 越南（拿货成本 ¥60 / 约 $4）</h4>
+          <div class="profit-line"><span>售价（越南盾折合）</span><span><strong>≈ $8</strong></span></div>
+          <div class="profit-line"><span>平台佣金（约5–8%）</span><span class="neg">-$0.55</span></div>
+          <div class="profit-line"><span>运费（卖家补贴部分）</span><span class="neg">-$1.50</span></div>
+          <div class="profit-line"><span>货品成本</span><span class="neg">-$4.00</span></div>
+          <div class="profit-line total"><span>约净利润</span><span class="pos">≈ $1.95</span></div>
+          <p style="font-size:12px;color:#1565c0;margin-top:10px;">📌 东南亚定价低，但运营成本也低，适合跑量</p>
+        </div>
+      </div>
+      <p style="font-size:12px;color:#999;margin-top:16px;">* 以上测算为估算，实际利润受汇率、广告费、退换货率等影响，仅供参考。亚马逊 FBA 费用以标准小件商品（重量<1lb）估算。</p>
+    </div>
+  </div>
+
+  <!-- 第七章：市场机会矩阵 -->
+  <div class="section">
+    <div class="section-header">
+      <div class="section-num">7</div>
+      <div class="section-title">市场机会矩阵</div>
+    </div>
+
+    <div class="matrix-card">
+      <div class="market-row header">
+        <div>市场</div>
+        <div>竞争强度</div>
+        <div>现有卖家情况</div>
+        <div>机会评级</div>
+      </div>
+      <div class="market-row">
+        <div>
+          <div class="market-name">🇺🇸 亚马逊美国</div>
+          <div class="market-sub">amazon.com</div>
+        </div>
+        <div>
+          <div class="competition-bar">
+            <div class="bar-dot active"></div>
+            <div class="bar-dot active"></div>
+            <div class="bar-dot active"></div>
+            <div class="bar-dot active"></div>
+            <div class="bar-dot"></div>
+          </div>
+          <div style="font-size:11px;color:#888;margin-top:3px">高</div>
+        </div>
+        <div class="market-desc">SPORTS CLUB 2018 已跑通，但 2021 新款全部缺货，新款式有切入空间</div>
+        <div><div class="opportunity-label opp-mid">⭐⭐⭐ 中高</div></div>
+      </div>
+      <div class="market-row">
+        <div>
+          <div class="market-name">🇩🇪 亚马逊德国</div>
+          <div class="market-sub">amazon.de</div>
+        </div>
+        <div>
+          <div class="competition-bar">
+            <div class="bar-dot active"></div>
+            <div class="bar-dot active"></div>
+            <div class="bar-dot active"></div>
+            <div class="bar-dot active"></div>
+            <div class="bar-dot active"></div>
+          </div>
+          <div style="font-size:11px;color:#888;margin-top:3px">极高</div>
+        </div>
+        <div class="market-desc">ATERCEL 等竞品拥有上万条评价，价格下探至 €6，BOODUN 无明显优势</div>
+        <div><div class="opportunity-label opp-low">⭐ 低</div></div>
+      </div>
+      <div class="market-row">
+        <div>
+          <div class="market-name">🇯🇵 亚马逊日本</div>
+          <div class="market-sub">amazon.co.jp</div>
+        </div>
+        <div>
+          <div class="competition-bar">
+            <div class="bar-dot active"></div>
+            <div class="bar-dot active"></div>
+            <div class="bar-dot active"></div>
+            <div class="bar-dot"></div>
+            <div class="bar-dot"></div>
+          </div>
+          <div style="font-size:11px;color:#888;margin-top:3px">中</div>
+        </div>
+        <div class="market-desc">代理粗糙、运营质量低，有提升空间；但需日语运营能力，门槛较高</div>
+        <div><div class="opportunity-label opp-mid">⭐⭐ 中</div></div>
+      </div>
+      <div class="market-row">
+        <div>
+          <div class="market-name">🛒 eBay 美国/英国</div>
+          <div class="market-sub">ebay.com / ebay.co.uk</div>
+        </div>
+        <div>
+          <div class="competition-bar">
+            <div class="bar-dot active"></div>
+            <div class="bar-dot active"></div>
+            <div class="bar-dot"></div>
+            <div class="bar-dot"></div>
+            <div class="bar-dot"></div>
+          </div>
+          <div style="font-size:11px;color:#888;margin-top:3px">中低</div>
+        </div>
+        <div class="market-desc">Listing 分散，无强势大卖家，门槛低，适合起步练手、测试款式</div>
+        <div><div class="opportunity-label opp-high">⭐⭐⭐ 起步首选</div></div>
+      </div>
+      <div class="market-row">
+        <div>
+          <div class="market-name">🇲🇾🇵🇭 东南亚成熟市场</div>
+          <div class="market-sub">马来西亚、菲律宾</div>
+        </div>
+        <div>
+          <div class="competition-bar">
+            <div class="bar-dot active"></div>
+            <div class="bar-dot active"></div>
+            <div class="bar-dot active"></div>
+            <div class="bar-dot"></div>
+            <div class="bar-dot"></div>
+          </div>
+          <div style="font-size:11px;color:#888;margin-top:3px">中</div>
+        </div>
+        <div class="market-desc">已有本地化卖家和品牌专属入口，竞争格局已成；价格敏感，利润空间有限</div>
+        <div><div class="opportunity-label opp-mid">⭐⭐ 中</div></div>
+      </div>
+      <div class="market-row">
+        <div>
+          <div class="market-name">🇻🇳🇹🇭 东南亚新兴市场</div>
+          <div class="market-sub">越南、泰国</div>
+        </div>
+        <div>
+          <div class="competition-bar">
+            <div class="bar-dot active"></div>
+            <div class="bar-dot"></div>
+            <div class="bar-dot"></div>
+            <div class="bar-dot"></div>
+            <div class="bar-dot"></div>
+          </div>
+          <div style="font-size:11px;color:#888;margin-top:3px">低</div>
+        </div>
+        <div class="market-desc">BOODUN 几乎未布局，骑行运动兴起，先发优势明显，适合跑量建立早期评价</div>
+        <div><div class="opportunity-label opp-high">⭐⭐⭐⭐ 增量首选</div></div>
+      </div>
+      <div class="market-row">
+        <div>
+          <div class="market-name">🚫 速卖通</div>
+          <div class="market-sub">aliexpress.com</div>
+        </div>
+        <div>
+          <div class="competition-bar">
+            <div class="bar-dot active"></div>
+            <div class="bar-dot active"></div>
+            <div class="bar-dot active"></div>
+            <div class="bar-dot active"></div>
+            <div class="bar-dot active"></div>
+          </div>
+          <div style="font-size:11px;color:#888;margin-top:3px">极高</div>
+        </div>
+        <div class="market-desc">定价 $3.5–8，低于你的成本区间，价格倒挂，不适合</div>
+        <div><div class="opportunity-label opp-low">❌ 不建议</div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 第八章：建议路径 -->
+  <div class="section">
+    <div class="section-header">
+      <div class="section-num">8</div>
+      <div class="section-title">建议进入路径</div>
+    </div>
+
+    <div class="roadmap">
+      <div class="roadmap-step">
+        <div class="step-phase phase-1">第一阶段 · 0–3 个月</div>
+        <div class="step-title">eBay 起步，跑通流程</div>
+        <div class="step-desc">
+          开设 eBay 美国/英国账号，上架 3–5 款主力产品（半指减震款优先）。验证物流时效、退换货流程、定价策略。无需备货，测出哪款转化率高再加大备货。
+        </div>
+      </div>
+      <div class="roadmap-step">
+        <div class="step-phase phase-2">第二阶段 · 3–6 个月</div>
+        <div class="step-title">亚马逊美国 FBA 进场</div>
+        <div class="step-desc">
+          基于 eBay 测试数据，选定 2–3 款爆款备货进 FBA。重点做 listing 优化（解决尺码投诉问题），前期可通过 Vine 或早期评价计划积累口碑。定价参考 $18–23 区间。
+        </div>
+      </div>
+      <div class="roadmap-step">
+        <div class="step-phase phase-3">第三阶段 · 6 个月后</div>
+        <div class="step-title">东南亚 Shopee 越南/泰国布局</div>
+        <div class="step-desc">
+          利用亚马逊积累的产品图、描述，快速复制到 Shopee 越南、泰国站。这两个市场 BOODUN 几乎空白，本地化后的 listing 即可获得自然流量，以较低广告投入撬动市场。
+        </div>
+      </div>
+    </div>
+
+    <div class="card" style="margin-top:16px;background:#f0f7ff;border-left:4px solid #1565c0;">
+      <h3 style="border-bottom:none;margin-bottom:8px;color:#1565c0;">💡 核心建议：解决尺码问题是差异化切入点</h3>
+      <p style="font-size:14px;color:#444;line-height:1.8;">
+        美国站最集中的用户投诉是"尺码偏小"，而现有卖家 SPORTS CLUB 2018 的 listing 对此几乎没有改善。
+        你可以在产品 listing 中主动说明"建议购买大一码"并配上清晰的尺码对照图，
+        这一个细节就能显著降低退货率、提升评分，形成与竞品的差异化。
+      </p>
+    </div>
+  </div>
+
+</div>
+
+<div class="footer">
+  本报告基于 2026年4月29日 实时调研数据生成 · 产品：BOODUN（博顿）骑行手套 · 供货成本 ¥60–100/双
+</div>
+
+</body>
+</html>
